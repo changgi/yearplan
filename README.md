@@ -61,7 +61,7 @@ npm install                    # vitest
 npm test                       # 단위 테스트 47
 python3 scripts/e2e_check.py --shots snapshots   # 화면 실조작 41 (Playwright)
 python3 harness/check.py       # H1~H4·H7 (파일·메타·사전·엔진·비밀값·CDN)
-python3 scripts/live_check.py  # 라이브 26
+python3 scripts/live_check.py  # 라이브 24
 python3 scripts/make_og.py     # 아이콘·공유 카드(1200×630)
 ```
 
