@@ -1,0 +1,16 @@
+{
+  "name": "yearplan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Yearplan — 연간 기록관리 업무계획을 스물네 개 표준 업무와 견주어 빠진 법정 업무·기한 초과·담당 공백을 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

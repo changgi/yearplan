@@ -1,0 +1,22 @@
+{
+  "name": "Yearplan",
+  "short_name": "Yearplan",
+  "description": "연간 기록관리 업무계획을 스물네 개 표준 업무와 견주어 빠진 법정 업무와 빈 자리를 판정합니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f4",
+  "theme_color": "#33402a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

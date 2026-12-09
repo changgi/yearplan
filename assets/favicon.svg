@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yearplan">
+<rect width="64" height="64" rx="13" fill="#33402a"/>
+<rect x="12" y="15" width="40" height="35" rx="3" fill="#e5eadd"/>
+<rect x="12" y="15" width="40" height="8" rx="3" fill="#f0f1f8"/>
+<path d="M17 19.5h3M26 19.5h3M35 19.5h3M44 19.5h3" stroke="#33402a" stroke-width="2" stroke-linecap="round"/>
+<path d="M18 31h6M27 31h6M36 31h6M18 38h6M27 38h6M18 45h6" stroke="#33402a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="45" cy="43" r="10" fill="#8a3b2a"/>
+<path d="M40.5 43.2l3 3 5.8-6" stroke="#e5eadd" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
